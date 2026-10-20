@@ -1,8 +1,8 @@
-# 🏠 House Price Prediction
+#  House Price Prediction
 
 A beginner-friendly machine learning project that predicts house prices using regression algorithms and provides an interactive web application built with Streamlit.
 
-## 📌 Project Overview
+##  Project Overview
 
 House price prediction is a supervised machine learning regression problem.
 
@@ -26,7 +26,7 @@ The project includes both a Jupyter/Google Colab notebook for machine learning e
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 * Understand a real-world regression problem
 * Perform exploratory data analysis
@@ -38,7 +38,7 @@ The project includes both a Jupyter/Google Colab notebook for machine learning e
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 | Technology   | Purpose                 |
 | ------------ | ----------------------- |
@@ -55,7 +55,7 @@ The project includes both a Jupyter/Google Colab notebook for machine learning e
 
 ---
 
-## 🤖 Machine Learning Models
+##  Machine Learning Models
 
 The project experiments with the following regression algorithms:
 
@@ -71,7 +71,7 @@ The models are compared using:
 
 ---
 
-## 📊 Project Workflow
+##  Project Workflow
 
 ```text
 Dataset
@@ -99,7 +99,7 @@ House Price Prediction
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 house_price_prediction/
@@ -121,7 +121,7 @@ house_price_prediction/
 
 ---
 
-## 🚀 Installation
+##  Installation
 
 Clone the repository:
 
@@ -155,7 +155,7 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Run the Application
+##  Run the Application
 
 Start the Streamlit application:
 
@@ -167,7 +167,7 @@ The application will open in your browser.
 
 ---
 
-## 🖥️ Application Screenshots
+##  Application Screenshots
 
 ### Home Page
 
@@ -191,7 +191,7 @@ screenshots/prediction.png
 
 ---
 
-## 📓 Machine Learning Notebook
+##  Machine Learning Notebook
 
 The complete machine learning workflow is available in:
 
@@ -212,7 +212,7 @@ The notebook contains:
 
 ---
 
-## 📈 Results
+##  Results
 
 The trained models are evaluated using MAE, RMSE and R².
 
@@ -222,7 +222,7 @@ The actual scores obtained during experimentation are included in the notebook.
 
 ---
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 * Hyperparameter tuning
 * Cross-validation
